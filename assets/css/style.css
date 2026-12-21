@@ -2478,216 +2478,49 @@ textarea:focus-visible {
    24. RESPONSIVE — 600px
 ========================================================= */
 
-@media (max-width: 600px) {
+/* MOBILE HERO SPACING FIX */
 
-    section {
-        width: calc(100% - 36px);
-        padding: 65px 0;
-    }
-
-    .navbar {
-        width: calc(100% - 36px);
-    }
-
-    .logo {
-        font-size: 1.8rem;
-    }
-
+@media (max-width: 850px) {
     .hero {
-        padding-top: 115px;
+        min-height: 0;
+        height: auto;
+        padding-top: calc(var(--header-height) + 30px);
+        padding-bottom: 25px;
+        align-content: start;
+        align-items: start;
+        gap: 0;
     }
 
-    .hero h1 {
-        font-size: clamp(2.5rem, 11vw, 3.5rem);
-        letter-spacing: -2px;
-    }
-
-    .hero-tag {
-        font-size: 0.7rem;
-    }
-
-    .eyebrow {
-        font-size: 0.65rem;
-        letter-spacing: 1.6px;
-    }
-
-    #typing-text {
-        font-size: 1.35rem;
-    }
-
-    .hero-left > p:not(.eyebrow) {
-        font-size: 0.87rem;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .hero-buttons a {
+    .hero-left {
         width: 100%;
     }
 
-    .hero-visual {
+    .hero-right {
         width: 100%;
-        height: 460px;
-
-        transform: scale(0.76);
-        transform-origin: center center;
-
-        margin-top: -25px;
-        margin-bottom: -35px;
+        min-width: 0;
     }
-
-    .profile-glass-panel {
-        width: 315px;
-    }
-
-    .tech-card-one {
-        left: -20px;
-    }
-
-    .tech-card-two {
-        right: -25px;
-    }
-
-    .tech-card-three {
-        left: -25px;
-    }
-
-    .visual-status-card {
-        right: -10px;
-    }
-
-    .about-no-image .about-content {
-        padding: 25px 20px;
-    }
-
-    .about-content h3 {
-        font-size: 1.05rem;
-    }
-
-    .about-content p:not(.section-kicker) {
-        font-size: 0.86rem;
-    }
-
-    .about-content ul {
-        grid-template-columns: 1fr;
-    }
-
-    .timeline {
-        padding-left: 28px;
-    }
-
-    .circle {
-        left: -27px;
-    }
-
-    .timeline-content {
-        padding: 21px;
-    }
-
-    .services-container,
-    .skills-container,
-    .project-container,
-    .certificate-container {
-        grid-template-columns: 1fr;
-    }
-
-    .service-card {
-        min-height: auto;
-    }
-
-    .skill-card {
-        min-height: 165px;
-    }
-
-    .project-card {
-        padding: 24px;
-    }
-
-    .certificate-image {
-        height: 210px;
-    }
-
-    .tech-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 10px;
-    }
-
-    .tech-item {
-        min-height: 100px;
-        padding: 12px 5px;
-    }
-
-    .tech-item i {
-        font-size: 1.4rem;
-    }
-
-    .tech-item span {
-        font-size: 0.62rem;
-    }
-
-    .contact-info,
-    .contact-form {
-        padding: 22px;
-    }
-
-    .stats-grid {
-        gap: 12px;
-    }
-
-    .stat-card {
-        min-height: 150px;
-        padding: 15px;
-    }
-
-    .stat-card h3 {
-        font-size: 1.65rem;
-    }
-
-    .footer-links {
-        gap: 14px;
-    }
-
 }
 
-
-/* =========================================================
-   25. RESPONSIVE — 380px
-========================================================= */
-
-@media (max-width: 380px) {
-
-    section {
-        width: calc(100% - 28px);
-    }
-
-    .hero h1 {
-        font-size: 2.35rem;
+@media (max-width: 600px) {
+    .hero {
+        padding-top: calc(var(--header-height) + 25px);
+        padding-bottom: 20px;
     }
 
     .hero-visual {
-        transform: scale(0.65);
-
-        margin-top: -55px;
-        margin-bottom: -65px;
+        width: 100%;
+        height: 350px;
+        margin: 5px auto -20px;
+        transform: scale(0.72);
+        transform-origin: top center;
     }
+}
 
-    .tech-grid {
-        grid-template-columns: repeat(2, 1fr);
+@media (max-width: 380px) {
+    .hero-visual {
+        height: 320px;
+        margin: 5px auto -25px;
+        transform: scale(0.64);
+        transform-origin: top center;
     }
-
-    .stats-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .timeline-content {
-        padding: 17px;
-    }
-
-    .footer-links {
-        gap: 12px;
-    }
-
 }
