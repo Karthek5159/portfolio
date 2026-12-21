@@ -1,0 +1,1032 @@
+
+/* =========================================================
+   VELASIRI KARTHEK — PREMIUM PORTFOLIO
+   THEME 03: SUNSET COPPER 2.0
+   Style: Cinematic Black & Copper Glassmorphism
+   Version: 2.0
+   Load AFTER style.css
+========================================================= */
+
+
+/* =========================================================
+   01. DESIGN SYSTEM
+========================================================= */
+
+:root {
+    color-scheme: dark;
+
+    --bg: #080504;
+    --bg-soft: #26130F;
+    --bg-deep: #030201;
+
+    --surface: rgba(18, 9, 6, 0.82);
+    --surface-soft: rgba(25, 12, 9, 0.72);
+    --surface-strong: rgba(15, 7, 5, 0.96);
+
+    --glass: rgba(25, 12, 9, 0.78);
+    --glass-strong: rgba(18, 8, 6, 0.94);
+
+    --border: rgba(240, 181, 141, 0.13);
+    --border-strong: rgba(240, 181, 141, 0.25);
+
+    --primary: #D47A4D;
+    --primary-light: #F0B58D;
+    --primary-soft: #FFF0E3;
+
+    --accent: #91452F;
+    --accent-dark: #51251C;
+
+    --text: #FFF0E3;
+    --text-muted: #C9A995;
+    --text-subtle: #A98A78;
+
+    --accent-glow: rgba(212, 122, 77, 0.28);
+    --accent-glow-strong: rgba(212, 122, 77, 0.42);
+
+    --shadow: 0 22px 65px rgba(0, 0, 0, 0.48);
+    --shadow-soft: 0 12px 35px rgba(0, 0, 0, 0.30);
+    --shadow-glow: 0 0 35px rgba(212, 122, 77, 0.12);
+
+    --radius-card: 20px;
+    --radius-small: 12px;
+}
+
+
+/* =========================================================
+   02. GLOBAL BACKGROUND
+========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--text);
+    background:
+        radial-gradient(ellipse at 12% 12%, rgba(81, 37, 28, 0.24), transparent 40%),
+        radial-gradient(ellipse at 88% 70%, rgba(145, 69, 47, 0.12), transparent 42%),
+        linear-gradient(135deg, #030201 0%, #080504 52%, #100804 100%);
+    background-attachment: fixed;
+}
+
+::selection {
+    background: rgba(212, 122, 77, 0.38);
+    color: #FFFFFF;
+}
+
+::-webkit-scrollbar-track {
+    background: #030201;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #91452F, #D47A4D);
+    border: 3px solid #030201;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #F0B58D;
+}
+
+
+/* =========================================================
+   03. AMBIENT AURORA
+========================================================= */
+
+.aurora-background {
+    opacity: 0.58;
+}
+
+.aurora-background .gradient {
+    opacity: 0.52;
+    filter: blur(100px);
+}
+
+.gradient1 {
+    background: radial-gradient(circle, rgba(145, 69, 47, 0.36), transparent 70%);
+}
+
+.gradient2 {
+    background: radial-gradient(circle, rgba(212, 122, 77, 0.23), transparent 70%);
+}
+
+.gradient3 {
+    background: radial-gradient(circle, rgba(240, 181, 141, 0.12), transparent 70%);
+}
+
+
+/* =========================================================
+   04. SECTION HEADINGS
+========================================================= */
+
+.section-kicker {
+    color: var(--primary-light);
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+section > h2,
+.section-title h2,
+#about h2 {
+    color: var(--text);
+    letter-spacing: -0.7px;
+}
+
+.section-title h2::after,
+section > h2::after {
+    background: linear-gradient(90deg, #91452F, #D47A4D, #F0B58D);
+    box-shadow: 0 0 18px rgba(212, 122, 77, 0.24);
+}
+
+.section-description,
+.section-title p:not(.section-kicker) {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   05. NAVIGATION
+========================================================= */
+
+header {
+    background: rgba(8, 5, 4, 0.86);
+    border-bottom: 1px solid rgba(240, 181, 141, 0.10);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+}
+
+.logo {
+    color: var(--text);
+}
+
+.logo span {
+    color: var(--primary-light);
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-light);
+}
+
+.nav-links a::after {
+    background: linear-gradient(90deg, #91452F, #D47A4D);
+    box-shadow: 0 0 10px rgba(212, 122, 77, 0.28);
+}
+
+.menu-toggle {
+    color: var(--primary-light);
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        background: rgba(12, 7, 5, 0.97);
+        border: 1px solid var(--border);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+    }
+
+    .nav-links a {
+        color: var(--text);
+    }
+
+    .nav-links a:hover {
+        color: var(--primary-light);
+    }
+}
+
+
+/* =========================================================
+   06. BUTTONS
+========================================================= */
+
+.btn-primary {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #91452F, #D47A4D);
+    border: 1px solid rgba(240, 181, 141, 0.28);
+    box-shadow: 0 8px 24px rgba(145, 69, 47, 0.20);
+    transition: transform 0.3s ease, box-shadow 0.3s ease,
+                background 0.3s ease;
+}
+
+.btn-primary:hover {
+    color: #1A0C07;
+    background: linear-gradient(135deg, #F0B58D, #FFF0E3);
+    box-shadow: 0 12px 32px rgba(212, 122, 77, 0.26);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    color: var(--primary-light);
+    background: rgba(38, 19, 15, 0.38);
+    border: 1px solid rgba(240, 181, 141, 0.28);
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    color: var(--text);
+    background: rgba(145, 69, 47, 0.25);
+    border-color: var(--primary);
+    box-shadow: 0 8px 25px rgba(145, 69, 47, 0.15);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   07. HERO SECTION
+========================================================= */
+
+.hero-tag {
+    color: var(--primary-light);
+    background: rgba(145, 69, 47, 0.16);
+    border: 1px solid rgba(240, 181, 141, 0.19);
+}
+
+.eyebrow {
+    color: var(--primary-light);
+}
+
+.gradient-text {
+    background: linear-gradient(
+        100deg,
+        #D47A4D 0%,
+        #F0B58D 48%,
+        #FFF0E3 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#typing-text {
+    color: var(--primary-light);
+}
+
+.hero-left > p:not(.eyebrow) {
+    color: var(--text-muted);
+    line-height: 1.85;
+}
+
+.social-icons a,
+.footer-social a {
+    color: var(--text-muted);
+    background: rgba(25, 12, 9, 0.65);
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover,
+.footer-social a:hover {
+    color: #FFF0E3;
+    background: rgba(145, 69, 47, 0.32);
+    border-color: var(--primary);
+    box-shadow: 0 0 20px rgba(212, 122, 77, 0.16);
+    transform: translateY(-3px);
+}
+
+.availability-note {
+    color: var(--primary-light);
+}
+
+
+/* =========================================================
+   08. HERO TECHNOLOGY SHOWCASE
+========================================================= */
+
+.visual-glow {
+    background: radial-gradient(
+        circle,
+        rgba(212, 122, 77, 0.22),
+        transparent 70%
+    );
+}
+
+.orbit {
+    border-color: rgba(212, 122, 77, 0.24);
+}
+
+.orbit-two {
+    border-color: rgba(240, 181, 141, 0.19);
+}
+
+.orbit-three {
+    border-color: rgba(145, 69, 47, 0.30);
+}
+
+.particle {
+    background: var(--primary-light);
+    box-shadow: 0 0 12px rgba(240, 181, 141, 0.62);
+}
+
+.profile-glass-panel {
+    background: linear-gradient(
+        145deg,
+        rgba(30, 14, 9, 0.88),
+        rgba(12, 7, 5, 0.96)
+    );
+    border: 1px solid rgba(240, 181, 141, 0.19);
+    box-shadow: var(--shadow), 0 0 35px rgba(145, 69, 47, 0.09);
+}
+
+.profile-panel-top {
+    border-bottom: 1px solid var(--border);
+}
+
+.panel-indicator {
+    background: var(--primary);
+    box-shadow: 0 0 12px rgba(212, 122, 77, 0.65);
+}
+
+.skill-core-orbit {
+    border-color: rgba(212, 122, 77, 0.42);
+}
+
+.core-orbit-two {
+    border-color: rgba(240, 181, 141, 0.24);
+}
+
+.skill-core {
+    color: #FFFFFF;
+    background: radial-gradient(circle at 30% 25%, #D47A4D, #51251C 78%);
+    border: 1px solid rgba(240, 181, 141, 0.35);
+    box-shadow: 0 0 35px rgba(212, 122, 77, 0.25);
+}
+
+.core-particle {
+    background: var(--primary-light);
+    box-shadow: 0 0 12px rgba(240, 181, 141, 0.7);
+}
+
+.hero-skill-item {
+    color: var(--text);
+    background: rgba(38, 19, 15, 0.55);
+    border: 1px solid rgba(240, 181, 141, 0.15);
+}
+
+.profile-panel-bottom {
+    border-top: 1px solid var(--border);
+}
+
+.profile-panel-name {
+    color: var(--text);
+}
+
+.profile-panel-role {
+    color: var(--primary-light);
+}
+
+.floating-tech-card {
+    color: var(--text);
+    background: rgba(15, 7, 5, 0.94);
+    border: 1px solid rgba(240, 181, 141, 0.19);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.42);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.floating-tech-card:hover {
+    border-color: rgba(240, 181, 141, 0.42);
+    box-shadow: 0 12px 30px rgba(145, 69, 47, 0.18);
+}
+
+.tech-card-icon {
+    color: var(--primary-light);
+}
+
+.tech-card-text strong {
+    color: var(--text);
+}
+
+.tech-card-text small {
+    color: var(--text-muted);
+}
+
+.visual-status-card {
+    color: var(--primary-light);
+    background: rgba(25, 12, 9, 0.92);
+    border: 1px solid var(--border);
+}
+
+.visual-caption {
+    color: var(--text-muted);
+}
+
+.caption-line {
+    background: linear-gradient(90deg, #91452F, #D47A4D);
+}
+
+
+/* =========================================================
+   09. ABOUT SECTION
+========================================================= */
+
+.about-no-image .about-content {
+    background: rgba(25, 12, 9, 0.24);
+    border: 1px solid rgba(240, 181, 141, 0.10);
+}
+
+.about-content h3 {
+    color: var(--primary-light);
+}
+
+.about-content p:not(.section-kicker) {
+    color: var(--text-muted);
+    line-height: 1.85;
+}
+
+.about-content li {
+    color: var(--text);
+}
+
+.about-content li::before {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   10. EXPERIENCE AND EDUCATION
+========================================================= */
+
+.timeline::before {
+    background: linear-gradient(
+        180deg,
+        #91452F,
+        #D47A4D,
+        #F0B58D
+    );
+}
+
+.circle {
+    background: var(--primary);
+    border: 3px solid #080504;
+    box-shadow: 0 0 18px rgba(212, 122, 77, 0.42);
+}
+
+.timeline-content {
+    color: var(--text);
+    background: rgba(22, 10, 7, 0.82);
+    border: 1px solid rgba(240, 181, 141, 0.14);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+    transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+    background: rgba(35, 16, 11, 0.90);
+    border-color: rgba(212, 122, 77, 0.40);
+    box-shadow: 0 15px 38px rgba(145, 69, 47, 0.15);
+    transform: translateY(-3px);
+}
+
+.timeline-content h3 {
+    color: var(--text);
+}
+
+.timeline-content h4 {
+    color: var(--primary-light);
+}
+
+.timeline-content > span {
+    color: var(--primary-light);
+}
+
+.timeline-content p,
+.timeline-content ul {
+    color: var(--text-muted);
+}
+
+.project-status {
+    color: var(--primary-light);
+    background: rgba(145, 69, 47, 0.18);
+    border: 1px solid rgba(240, 181, 141, 0.16);
+}
+
+
+/* =========================================================
+   11. CAREER INTERESTS
+========================================================= */
+
+.service-card {
+    color: var(--text);
+    background: linear-gradient(
+        145deg,
+        rgba(24, 11, 7, 0.92),
+        rgba(13, 7, 5, 0.96)
+    );
+    border: 1px solid rgba(240, 181, 141, 0.13);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.35s ease, border-color 0.35s ease,
+                box-shadow 0.35s ease, background 0.35s ease;
+}
+
+.service-card::before {
+    background: linear-gradient(
+        135deg,
+        rgba(212, 122, 77, 0.14),
+        transparent 65%
+    );
+}
+
+.service-card:hover {
+    background: linear-gradient(
+        145deg,
+        rgba(38, 19, 15, 0.94),
+        rgba(18, 8, 6, 0.98)
+    );
+    border-color: rgba(212, 122, 77, 0.38);
+    box-shadow: 0 14px 38px rgba(145, 69, 47, 0.16);
+    transform: translateY(-6px);
+}
+
+.service-card > i {
+    color: var(--primary-light);
+}
+
+.service-card h3 {
+    color: var(--text);
+}
+
+.service-card p {
+    color: var(--text-muted);
+}
+
+
+/* =========================================================
+   12. TECHNICAL SKILLS
+========================================================= */
+
+.skill-card {
+    color: var(--text);
+    background: linear-gradient(
+        145deg,
+        rgba(24, 11, 7, 0.92),
+        rgba(13, 7, 5, 0.96)
+    );
+    border: 1px solid rgba(240, 181, 141, 0.13);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.35s ease, border-color 0.35s ease,
+                box-shadow 0.35s ease, background 0.35s ease;
+}
+
+.skill-card:hover {
+    background: rgba(38, 19, 15, 0.92);
+    border-color: rgba(212, 122, 77, 0.4);
+    box-shadow: 0 14px 38px rgba(145, 69, 47, 0.16);
+    transform: translateY(-5px);
+}
+
+.skill-card > i {
+    color: var(--primary-light);
+}
+
+.skill-card h3 {
+    color: var(--text);
+}
+
+.skill-card p {
+    color: var(--text-muted);
+}
+
+
+/* =========================================================
+   13. PROJECTS
+========================================================= */
+
+.project-card {
+    color: var(--text);
+    background: linear-gradient(
+        145deg,
+        rgba(24, 11, 7, 0.94),
+        rgba(11, 6, 4, 0.98)
+    );
+    border: 1px solid rgba(240, 181, 141, 0.13);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.35s ease, border-color 0.35s ease,
+                box-shadow 0.35s ease, background 0.35s ease;
+}
+
+.project-card:hover {
+    background: linear-gradient(
+        145deg,
+        rgba(38, 19, 15, 0.95),
+        rgba(17, 8, 5, 0.98)
+    );
+    border-color: rgba(212, 122, 77, 0.42);
+    box-shadow: 0 16px 42px rgba(145, 69, 47, 0.19);
+    transform: translateY(-7px);
+}
+
+.project-card h3 {
+    color: var(--text);
+}
+
+.project-card > p {
+    color: var(--text-muted);
+    line-height: 1.75;
+}
+
+.tech-stack span {
+    color: var(--primary-light);
+    background: rgba(145, 69, 47, 0.17);
+    border: 1px solid rgba(240, 181, 141, 0.14);
+}
+
+.tooltip {
+    color: var(--text);
+    background: #26130F;
+    border: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   14. CERTIFICATIONS
+========================================================= */
+
+.certificate-card {
+    background: rgba(18, 9, 6, 0.88);
+    border: 1px solid rgba(240, 181, 141, 0.14);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.3s ease, border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.certificate-card:hover {
+    border-color: rgba(212, 122, 77, 0.42);
+    box-shadow: 0 14px 38px rgba(145, 69, 47, 0.16);
+    transform: translateY(-5px);
+}
+
+.certificate-image {
+    border: 1px solid rgba(240, 181, 141, 0.15);
+}
+
+.certificate-modal {
+    background: rgba(3, 2, 1, 0.97);
+}
+
+.certificate-modal img {
+    border: 1px solid rgba(240, 181, 141, 0.22);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+}
+
+.close-modal {
+    color: var(--primary-light);
+}
+
+.close-modal:hover {
+    color: #FFF0E3;
+}
+
+
+/* =========================================================
+   15. TECHNOLOGY STACK
+========================================================= */
+
+.tech-item {
+    color: var(--text-muted);
+    background: rgba(20, 10, 7, 0.78);
+    border: 1px solid rgba(240, 181, 141, 0.12);
+    transition: all 0.3s ease;
+}
+
+.tech-item:hover {
+    color: var(--text);
+    background: rgba(81, 37, 28, 0.30);
+    border-color: rgba(212, 122, 77, 0.40);
+    box-shadow: 0 10px 25px rgba(145, 69, 47, 0.13);
+    transform: translateY(-3px);
+}
+
+.tech-item i {
+    color: var(--primary-light);
+}
+
+.tech-item span {
+    color: var(--text-muted);
+}
+
+
+/* =========================================================
+   16. GITHUB
+========================================================= */
+
+.github-card {
+    color: var(--text);
+    background: linear-gradient(
+        145deg,
+        rgba(24, 11, 7, 0.92),
+        rgba(12, 6, 4, 0.97)
+    );
+    border: 1px solid rgba(240, 181, 141, 0.14);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: all 0.3s ease;
+}
+
+.github-card > i {
+    color: var(--primary-light);
+}
+
+.github-card h3 {
+    color: var(--text);
+}
+
+.github-card p {
+    color: var(--text-muted);
+}
+
+.github-card:hover {
+    border-color: rgba(212, 122, 77, 0.4);
+    box-shadow: 0 14px 38px rgba(145, 69, 47, 0.16);
+    transform: translateY(-4px);
+}
+
+
+/* =========================================================
+   17. CONTACT
+========================================================= */
+
+.contact-info {
+    color: var(--text);
+    background: rgba(18, 9, 6, 0.88);
+    border: 1px solid rgba(240, 181, 141, 0.14);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+}
+
+.contact-form {
+    background: rgba(18, 9, 6, 0.88);
+    border: 1px solid rgba(240, 181, 141, 0.14);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+}
+
+.contact-title {
+    color: var(--text);
+}
+
+.contact-subtitle {
+    color: var(--text-muted);
+}
+
+.info-item > i {
+    color: var(--primary-light);
+}
+
+.info-item h4 {
+    color: var(--text);
+}
+
+.info-item a,
+.info-item p {
+    color: var(--text-muted);
+}
+
+.info-item a:hover {
+    color: var(--primary-light);
+}
+
+.contact-title i {
+    color: var(--primary-light);
+}
+
+.contact-form label {
+    color: var(--text);
+}
+
+.contact-form input,
+.contact-form textarea {
+    color: var(--text);
+    background: rgba(5, 3, 2, 0.78);
+    border: 1px solid rgba(240, 181, 141, 0.16);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: rgba(201, 169, 149, 0.58);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(212, 122, 77, 0.11);
+    outline: none;
+}
+
+.contact-form button {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #91452F, #D47A4D);
+}
+
+.contact-form button:hover {
+    color: #1A0C07;
+    background: linear-gradient(135deg, #F0B58D, #FFF0E3);
+}
+
+
+/* =========================================================
+   18. PORTFOLIO STATISTICS
+========================================================= */
+
+.stat-card {
+    color: var(--text);
+    background: rgba(18, 9, 6, 0.88);
+    border: 1px solid rgba(240, 181, 141, 0.14);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    background: rgba(38, 19, 15, 0.75);
+    border-color: rgba(212, 122, 77, 0.38);
+    box-shadow: 0 12px 32px rgba(145, 69, 47, 0.14);
+    transform: translateY(-4px);
+}
+
+.stat-card > i {
+    color: var(--primary-light);
+}
+
+.stat-card h3 {
+    color: var(--primary-light);
+}
+
+.stat-card span {
+    color: var(--text-muted);
+}
+
+
+/* =========================================================
+   19. FOOTER
+========================================================= */
+
+.footer {
+    color: var(--text-muted);
+    background: rgba(3, 2, 1, 0.86);
+    border-top: 1px solid rgba(240, 181, 141, 0.12);
+}
+
+.footer h3 {
+    color: var(--text);
+}
+
+.footer > p {
+    color: var(--text-muted);
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-light);
+}
+
+.footer .copyright {
+    color: rgba(201, 169, 149, 0.68);
+}
+
+
+/* =========================================================
+   20. ACCESSIBILITY AND FOCUS
+========================================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   21. ADDITIONAL PREMIUM DETAILS
+========================================================= */
+
+.profile-glass-panel,
+.service-card,
+.skill-card,
+.project-card,
+.certificate-card,
+.github-card,
+.contact-info,
+.contact-form,
+.stat-card {
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.profile-glass-panel,
+.service-card,
+.skill-card,
+.project-card,
+.certificate-card,
+.github-card,
+.contact-info,
+.contact-form,
+.stat-card {
+    transition:
+        background 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.status-dot.completed {
+    background: #F0B58D;
+    box-shadow: 0 0 10px rgba(240, 181, 141, 0.5);
+}
+
+.status-dot.ongoing {
+    background: #D47A4D;
+    box-shadow: 0 0 10px rgba(212, 122, 77, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+
+/* =========================================================
+   22. FINAL BLACK + COPPER BACKGROUND ENHANCEMENT
+========================================================= */
+
+:root {
+    --bg: #080504;
+    --bg-soft: #26130F;
+    --bg-deep: #030201;
+
+    --glass: rgba(18, 9, 6, 0.82);
+    --glass-strong: rgba(12, 6, 4, 0.96);
+
+    --border: rgba(240, 181, 141, 0.13);
+}
+
+body {
+    background:
+        radial-gradient(
+            ellipse at 12% 12%,
+            rgba(81, 37, 28, 0.27),
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 88% 65%,
+            rgba(145, 69, 47, 0.15),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #030201 0%,
+            #080504 45%,
+            #160904 75%,
+            #030201 100%
+        );
+    background-attachment: fixed;
+}
+
+.aurora-background {
+    opacity: 0.58;
+}
+
+.aurora-background .gradient {
+    opacity: 0.52;
+}
+
+.profile-glass-panel,
+.service-card,
+.skill-card,
+.project-card,
+.certificate-card,
+.github-card,
+.contact-info,
+.contact-form,
+.stat-card {
+    background: rgba(15, 7, 5, 0.82);
+    border-color: rgba(240, 181, 141, 0.13);
+}
+
+.btn-primary:hover,
+.project-card:hover,
+.service-card:hover,
+.skill-card:hover {
+    box-shadow: 0 12px 35px rgba(145, 69, 47, 0.22);
+}
+
+
